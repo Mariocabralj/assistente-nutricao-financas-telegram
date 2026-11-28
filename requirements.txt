@@ -1,0 +1,11 @@
+python-telegram-bot[job-queue]>=22,<23
+anthropic>=2.14,<3
+openai>=3.60,<4
+sqlalchemy>=2.0,<3
+pg8000>=1.31,<2
+starlette>=1.10,<2
+uvicorn>=0.55,<1
+pydantic>=2.13,<3
+python-dotenv>=1.2
+tzdata>=2026.1
+pytest>=9

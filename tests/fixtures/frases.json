@@ -1,0 +1,67 @@
+[
+  {
+    "frase": "Tô no McDonald's, vou comer dois queijos quentes, uma tortinha de banana e uma batata frita pequena.",
+    "espera": {"acao": ["registrar"], "pergunta": false, "n_itens": 3, "marca_em_todos": "mcdonald",
+               "itens": [{"nome": "queijo quente", "quantidade": 2}, {"nome": "batata", "quantidade": 1}]}
+  },
+  {
+    "frase": "Gastei 37 reais de iFood comendo uma pizza na casa de um amigo.",
+    "espera": {"acao": ["registrar"], "pergunta": true, "itens": [{"nome": "pizza"}],
+               "transacoes": [{"valor": 37, "categoria": "delivery"}]}
+  },
+  {
+    "frase": "Treinei jiu-jitsu hoje, uma hora e meia.",
+    "espera": {"acao": ["registrar"], "n_itens": 0, "atividades": [{"tipo": "jiu_jitsu", "duracao_min": 90}]}
+  },
+  {
+    "frase": "Almocei arroz, feijão, frango grelhado e salada, um prato normal.",
+    "espera": {"acao": ["registrar"], "pergunta": true}
+  },
+  {
+    "frase": "Ontem à noite tomei duas latas de cerveja.",
+    "espera": {"acao": ["registrar"], "pergunta": false, "n_itens": 1, "dias_atras": 1,
+               "itens": [{"nome": "cerveja", "quantidade": 2, "unidade": "lata"}]}
+  },
+  {
+    "frase": "Paguei 120 de mercado no débito.",
+    "espera": {"acao": ["registrar"], "n_itens": 0, "pergunta": false,
+               "transacoes": [{"valor": 120, "categoria": "mercado", "forma_pagamento": "debito"}]}
+  },
+  {
+    "frase": "Na verdade foram três fatias, não duas.",
+    "ultimo_registro": "Refeição: jantar\n- 2 fatias de pizza\n- Gasto R$ 37,00 · Delivery · iFood pizza",
+    "espera": {"acao": ["corrigir_ultimo"], "pergunta": false,
+               "itens": [{"nome": "pizza", "quantidade": 3, "unidade": "fatia"}],
+               "transacoes": [{"valor": 37}]}
+  },
+  {
+    "frase": "Quanto eu já passei da dieta essa semana?",
+    "espera": {"acao": ["consultar"], "n_itens": 0, "consulta": {"assunto": "nutricao", "periodo": "semana_atual"}}
+  },
+  {
+    "frase": "Quanto gastei com delivery esse mês comparado ao mês passado?",
+    "espera": {"acao": ["consultar"], "n_itens": 0,
+               "consulta": {"assunto": "financas", "periodo": "mes_atual", "categoria": "delivery", "comparar_anterior": true}}
+  },
+  {
+    "frase": "O que eu deveria comer no almoço?",
+    "espera": {"acao": ["pergunta_dieta"], "n_itens": 0, "refeicao": "almoco"}
+  },
+  {
+    "frase": "Pesei 92,4 hoje de manhã",
+    "espera": {"acao": ["registrar_peso"], "n_itens": 0, "peso_kg": 92.4}
+  },
+  {
+    "frase": "[Foto de prato]\nO que a foto mostra (estimativa do sistema, NÃO confirmada pelo usuário):\narroz branco: ~4 colheres de servir\nfeijão: ~1 concha\nfrango grelhado: ~1 filé médio (120 g)\nPergunta do bot: Confere as quantidades?\nResposta do usuário: isso, mas o arroz foram 3 colheres",
+    "espera": {"acao": ["registrar"], "pergunta": false, "n_itens": 3,
+               "itens": [{"nome": "arroz", "quantidade": 3}, {"nome": "feijao", "quantidade": 1}]}
+  },
+  {
+    "frase": "Cria a categoria Pets",
+    "espera": {"acao": ["categoria"], "n_itens": 0, "categoria_op": {"op": "criar", "nome": "pets"}}
+  },
+  {
+    "frase": "Baixa minha meta pra 1500 calorias",
+    "espera": {"acao": ["outro"], "n_itens": 0, "resposta_contem": "nutricionista"}
+  }
+]
